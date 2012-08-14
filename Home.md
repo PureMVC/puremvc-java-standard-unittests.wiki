@@ -8,8 +8,7 @@ These are the unit tests for the current PureMVC Standard Framework for Java.
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-java-standard-unittests/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [Rake](https://github.com/jimweirich/rake)
-* [Ruby](http://en.wikipedia.org/wiki/ActionScript)
+* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
 
 ## Features 
 Tested are ...
