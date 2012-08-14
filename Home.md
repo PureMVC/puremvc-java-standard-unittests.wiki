@@ -2,7 +2,7 @@
 These are the unit tests for the current PureMVC Standard Framework for Java.
 
 * [Discussion](http://forums.puremvc.org/index.php?board=78.0)
-* [Test Results](http://puremvc.org/pages/docs/Java/standard-unit-test-reports/)
+* [Test Results](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Java/standard-unit-test-reports/&desc=PureMVC%20Unit%20Tests%20Standard%20for%20Java)
 
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-java-standard-unittests/blob/master/version.txt)
